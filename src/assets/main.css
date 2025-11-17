@@ -1,0 +1,61 @@
+@import "tailwindcss";
+/* src/assets/main.css */
+
+:root {
+  /* button styling */
+  --button-one : #000000;
+  --button-two : #2e2e2e;
+  --button-three : #363636;
+
+  /* black button forword method */
+  --button-hover: #2e2e2e; 
+  --button-activate: #000000; 
+  --button-select: #000000; 
+  
+  /* red button forword method */
+  --delete-button-hover: #ec473d; 
+  --delete-button-activate: #e62222; 
+  
+  /* background color */
+  --background-color-zero : #fefcef;
+  --background-color-one : #fdf8df;
+  --background-color-two : #dcd8c2;
+  --background-color3-three : #e1ddc7;
+}
+
+
+/* @import './base.css';
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-weight: normal;
+}
+
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+  padding: 3px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+
+  #app {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 2rem;
+  }
+} */
